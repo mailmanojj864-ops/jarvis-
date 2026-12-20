@@ -8,16 +8,6 @@ Inspired by the concept of JARVIS from the Marvel universe, this project explore
 
 ---
 
-## 🖥️ Interface
-
-<p align="center">
-  <img src="assets/jarvis-dashboard.png" alt="JARVIS Dashboard" width="100%">
-</p>
-
-JARVIS provides a real-time futuristic dashboard with system information, communication logs, task management, command input, microphone controls, and an interactive central HUD.
-
----
-
 # 🧠 What is JARVIS?
 
 JARVIS is more than a chatbot.
